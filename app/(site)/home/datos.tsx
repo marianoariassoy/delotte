@@ -4,12 +4,12 @@ import CountUp from "react-countup";
 const datos = ({ lang }: { lang: string }) => {
   const data = [
     {
-      number: 50,
+      number: 55,
       labelEs: "Años de experiencia",
       labelEn: "Years of Experience",
     },
     {
-      number: 17,
+      number: 25,
       labelEs: "Hectáreas productivas",
       labelEn: "Productive Areas",
     },

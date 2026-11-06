@@ -4,7 +4,7 @@ import MisionVision from "./misionvision";
 import Valores from "./valores";
 import Title from "@/components/title";
 import { getHomeData } from "@/lib/api";
-import Columnas from "@/components/columnas";
+// import Columnas from "@/components/columnas";
 import { splitTextInHalf } from "@/lib/utils";
 
 export default async function Nosotros() {
@@ -12,7 +12,7 @@ export default async function Nosotros() {
   const lang = (cookieStore.get("lang")?.value || "es") as "es" | "en";
   const data = await getHomeData(lang);
 
-  const [parte1, parte2] = splitTextInHalf(data[7].text);
+  // const [parte1, parte2] = splitTextInHalf(data[7].text);
   return (
     <div className="flex flex-col mt-30 px-4 scroll-m-30">
       <Title
@@ -35,12 +35,6 @@ export default async function Nosotros() {
         </div>
       </div>
 
-      <Columnas
-        title={lang === "es" ? "NUESTRA HISTORIA" : "Our History"}
-        textLeft={parte1}
-        textRight={parte2}
-      />
-
       <img
         src="https://marianoarias.soy/works/delotte/assets/quienes_somos-2.webp"
         alt="Quienes somos 2"
@@ -50,6 +44,12 @@ export default async function Nosotros() {
       <MisionVision lang={lang} />
 
       <Valores lang={lang} />
+
+      {/* <Columnas
+        title={lang === "es" ? "NUESTRA HISTORIA" : "Our History"}
+        textLeft={parte1}
+        textRight={parte2}
+      /> */}
     </div>
   );
 }
