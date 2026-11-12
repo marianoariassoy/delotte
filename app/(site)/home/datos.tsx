@@ -34,7 +34,7 @@ const datos = ({ lang }: { lang: string }) => {
                 end={item.number}
                 duration={2}
                 enableScrollSpy={true}
-                scrollSpyOnce={true}
+                scrollSpyOnce={false}
               />
               {item.number === 17 && "mil"}
             </div>
