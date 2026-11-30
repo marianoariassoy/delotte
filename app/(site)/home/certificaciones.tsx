@@ -33,7 +33,7 @@ export default async function Certificaciones({
             key={logo.id}
             src={logo.image}
             alt="logo"
-            className="max-h-16 md:max-h-24 max-w-24 md:max-w-35 object-contain hover:scale-103 transition-all cursor-pointer"
+            className="max-h-16 md:max-h-24 max-w-24 md:max-w-35 object-contain"
           />
         ))}
       </div>
