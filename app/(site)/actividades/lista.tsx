@@ -20,11 +20,11 @@ const Lista = ({
   const [activeTitle, setActiveTitle] = useState("");
 
   return (
-    <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-12 items-start pb-20">
+    <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-12 items-start pb-20 mt-20">
       <div className="flex flex-col gap-12 md:pr-20">
         {/* PRODUCTOS */}
         <div className="flex flex-col gap-4">
-          <h3 className="font-bold">
+          <h3 className="font-bold font-base">
             {lang === "es" ? "PRODUCTOS" : "PRODUCTS"}
           </h3>
           <ul className="flex flex-col gap-4">
@@ -60,7 +60,7 @@ const Lista = ({
 
         {/* SERVICIOS */}
         <div className="flex flex-col gap-4">
-          <h3 className="font-bold text-xs">
+          <h3 className="font-bold font-base">
             {lang === "es" ? "SERVICIOS" : "SERVICES"}
           </h3>
           <ul className="flex flex-col gap-4">

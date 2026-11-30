@@ -77,7 +77,7 @@ export default function Home() {
                 info@grupodelotte.com
               </a>
             </li>
-            <li>(+54 9) 381 4252708</li>
+            <li>+54 381 4254875</li>
           </ul>
         </div>
       </div>
